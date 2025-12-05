@@ -6,7 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services
 builder.Services.AddControllers();
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlite("Data Source=produkty.db")); // SQLite база
+    options.UseSqlite("Data Source=produkty.db"));
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -22,10 +22,14 @@ using (var scope = app.Services.CreateScope())
 // Middleware
 app.UseSwagger();
 app.UseSwaggerUI();
-app.UseStaticFiles(); // для wwwroot
+
+app.UseDefaultFiles(); // разрешает открывать index.html по /
+app.UseStaticFiles();   // отдаёт статические файлы
+
 app.MapControllers();
 
-// **Важно для Docker**: слушаем все интерфейсы
-app.Urls.Add("http://0.0.0.0:5000");
+// Render требует слушать 0.0.0.0 на порту из ENV PORT
+var port = Environment.GetEnvironmentVariable("PORT") ?? "5000";
+app.Urls.Add($"http://0.0.0.0:{port}");
 
 app.Run();
