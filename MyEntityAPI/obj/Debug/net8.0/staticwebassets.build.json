@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "Z4KuJjNjO8hNtwyRKOJKEockMvXtFuevb8bMR1jdruE=",
+  "Source": "MyEntityAPI",
+  "BasePath": "_content/MyEntityAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MyEntityAPI\\wwwroot",
+      "Source": "MyEntityAPI",
+      "ContentRoot": "C:\\Users\\olllr\\Desktop\\CRUD_RomanVasheka62014\\MyEntityAPI\\wwwroot\\",
+      "BasePath": "_content/MyEntityAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\olllr\\Desktop\\CRUD_RomanVasheka62014\\MyEntityAPI\\wwwroot\\index.html",
+      "SourceId": "MyEntityAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\olllr\\Desktop\\CRUD_RomanVasheka62014\\MyEntityAPI\\wwwroot\\",
+      "BasePath": "_content/MyEntityAPI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}

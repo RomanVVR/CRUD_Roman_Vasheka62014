@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\olllr\\Desktop\\CRUD_RomanVasheka62014\\MyEntityAPI\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MyEntityAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MyEntityAPI.props",
+      "PackagePath": "build\\MyEntityAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MyEntityAPI.props",
+      "PackagePath": "buildMultiTargeting\\MyEntityAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MyEntityAPI.props",
+      "PackagePath": "buildTransitive\\MyEntityAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
